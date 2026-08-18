@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "br.com.curso.battlescanner"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "br.com.curso.battlescanner"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
